@@ -1,0 +1,262 @@
+/* ===========================
+   DASHBOARD
+=========================== */
+
+.dashboard-section{
+    min-height:100vh;
+    background:#0F172A;
+    padding:35px 0 60px;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.dashboard-header{
+    color:white;
+    margin-bottom:25px;
+}
+
+.dashboard-header h2{
+    font-size:38px;
+    font-weight:700;
+}
+
+.dashboard-header span{
+    color:#A5B4FC;
+}
+
+.dashboard-header p{
+    color:#CBD5E1;
+    font-size:18px;
+    margin-top:8px;
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.search-box{
+    margin-bottom:25px;
+}
+
+.search-box input{
+    width:100%;
+    padding:16px 20px;
+    background:#1E293B;
+    color:white;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:15px;
+    outline:none;
+    font-size:16px;
+}
+
+.search-box input::placeholder{
+    color:#94A3B8;
+}
+
+.search-box input:focus{
+    border-color:#6366F1;
+}
+
+/* ===========================
+   ACTION CARDS
+=========================== */
+
+.action-card{
+
+    background:#1E293B;
+
+    border-radius:18px;
+
+    padding:28px;
+
+    text-align:center;
+
+    color:white;
+
+    height:100%;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+}
+
+.action-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#6366F1;
+
+    box-shadow:0 15px 30px rgba(99,102,241,.25);
+
+}
+
+.action-icon{
+
+    width:70px;
+
+    height:70px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#4F46E5;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+
+.action-card h4{
+
+    font-size:24px;
+
+    margin-bottom:12px;
+
+}
+
+.action-card p{
+
+    color:#CBD5E1;
+
+    margin-bottom:20px;
+
+    line-height:1.6;
+
+}
+
+.action-card button{
+
+    background:#6366F1;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 28px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.action-card button:hover{
+
+    background:#4338CA;
+
+}
+
+/* ===========================
+   SCHEDULE
+=========================== */
+
+.schedule-card{
+
+    background:#1E293B;
+
+    border-radius:18px;
+
+    padding:28px;
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.schedule-card h4{
+
+    margin-bottom:20px;
+
+}
+
+.schedule-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 0;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.schedule-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.schedule-item span{
+
+    color:#818CF8;
+
+    font-weight:600;
+
+    min-width:90px;
+
+}
+
+.schedule-item p{
+
+    margin:0;
+
+    color:#E2E8F0;
+
+    flex:1;
+
+    text-align:right;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.dashboard-header{
+
+    text-align:center;
+
+}
+
+.dashboard-header h2{
+
+    font-size:30px;
+
+}
+
+.schedule-item{
+
+    flex-direction:column;
+
+    gap:6px;
+
+    text-align:center;
+
+}
+
+.schedule-item p{
+
+    text-align:center;
+
+}
+
+}

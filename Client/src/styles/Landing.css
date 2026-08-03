@@ -1,0 +1,770 @@
+/* =====================================
+   LANDING PAGE - PART 2
+===================================== */
+
+.hero-section{
+    min-height:70vh;
+    display:flex;
+    align-items:center;
+    padding:35px 0;
+    overflow:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e1b4b,
+        #312e81
+    );
+}
+/* ===========================
+   LEFT SIDE
+=========================== */
+
+.hero-left{
+    padding-right:40px;
+}
+
+.hero-tag{
+
+    display:inline-block;
+
+    background:#EEF2FF;
+
+    color:#4F46E5;
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+.hero-left h1{
+
+    font-size:64px;
+
+    line-height:1.1;
+
+    font-weight:800;
+
+    color:#111827;
+
+}
+
+.hero-left h1 span{
+
+    color:#4F46E5;
+
+}
+
+.hero-left p{
+
+    margin-top:25px;
+
+    margin-bottom:35px;
+
+    color:#6B7280;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+}
+
+.hero-buttons{
+
+    margin-bottom:45px;
+
+}
+
+.hero-buttons .btn{
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+}
+
+.hero-buttons .btn-primary{
+
+    background:#4F46E5;
+
+    border:none;
+
+}
+
+.hero-buttons .btn-primary:hover{
+
+    background:#4338CA;
+
+}
+
+.hero-stats{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+.stat-box{
+
+    background:white;
+
+    width:120px;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.06);
+
+}
+
+.stat-box h3{
+
+    margin:0;
+
+    font-size:30px;
+
+    color:#4F46E5;
+
+    font-weight:700;
+
+}
+
+.stat-box span{
+
+    color:#6B7280;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.hero-right{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.hero-box{
+
+    width:520px;
+
+    height:520px;
+
+    position:relative;
+
+}
+
+/* Glow */
+
+.glow-circle{
+
+    position:absolute;
+
+    width:320px;
+
+    height:320px;
+
+    background:#C7D2FE;
+
+    border-radius:50%;
+
+    filter:blur(70px);
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    opacity:.7;
+
+}
+/* =====================================
+   CENTER BOX
+===================================== */
+
+.center-box{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:280px;
+    height:280px;
+
+    border-radius:28px;
+
+    background:linear-gradient(135deg,#4F46E5,#7C3AED);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0 30px 60px rgba(79,70,229,.35);
+
+    z-index:10;
+
+    transition:.4s;
+
+}
+
+.center-box:hover{
+
+    transform:translate(-50%,-50%) scale(1.05);
+
+}
+
+.ai-logo{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    background:white;
+
+    color:#4F46E5;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.center-box h2{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.center-box p{
+
+    font-size:15px;
+
+    opacity:.9;
+
+    margin-bottom:25px;
+
+}
+
+.center-btn{
+
+    border:none;
+
+    background:white;
+
+    color:#4F46E5;
+
+    padding:12px 26px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.center-btn:hover{
+
+    background:#F3F4F6;
+
+    transform:translateY(-3px);
+
+}
+
+/* =====================================
+   FLOATING CARDS
+===================================== */
+
+.floating-card{
+
+    position:absolute;
+
+    width:180px;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    z-index:20;
+
+}
+
+.floating-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 50px rgba(0,0,0,.12);
+
+}
+
+.floating-card h5{
+
+    margin:0;
+
+    margin-top:10px;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    color:#111827;
+
+}
+
+.floating-card small{
+
+    color:#6B7280;
+
+    font-size:14px;
+
+}
+
+/* ======================
+   CARD POSITION
+====================== */
+
+.card-top{
+
+    top:10px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+
+.card-left{
+
+    left:0;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+}
+
+.card-right{
+
+    right:0;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+}
+
+.card-bottom{
+
+    left:50%;
+
+    bottom:10px;
+
+    transform:translateX(-50%);
+
+}
+
+/* ======================
+   STATUS DOTS
+====================== */
+
+.status{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+}
+
+.green{
+
+    background:#22C55E;
+
+}
+
+.blue{
+
+    background:#3B82F6;
+
+}
+
+.orange{
+
+    background:#F59E0B;
+
+}
+
+.purple{
+
+    background:#8B5CF6;
+
+}
+/* =====================================
+   PART 4
+   Animations + Responsive
+===================================== */
+
+/* Floating Animation */
+
+.center-box{
+    animation:floatCenter 5s ease-in-out infinite;
+}
+
+.card-top{
+    animation:floatTop 4s ease-in-out infinite;
+}
+
+.card-bottom{
+    animation:floatBottom 4.5s ease-in-out infinite;
+}
+
+.card-left{
+    animation:floatLeft 5s ease-in-out infinite;
+}
+
+.card-right{
+    animation:floatRight 5.5s ease-in-out infinite;
+}
+
+/* Glow Animation */
+
+.glow-circle{
+    animation:glowPulse 6s ease-in-out infinite;
+}
+
+/* =======================
+   KEYFRAMES
+======================= */
+
+@keyframes floatCenter{
+
+    0%,100%{
+        transform:translate(-50%,-50%);
+    }
+
+    50%{
+        transform:translate(-50%,-55%);
+    }
+
+}
+
+@keyframes floatTop{
+
+    0%,100%{
+        transform:translateX(-50%);
+    }
+
+    50%{
+        transform:translate(-50%,-12px);
+    }
+
+}
+
+@keyframes floatBottom{
+
+    0%,100%{
+        transform:translateX(-50%);
+    }
+
+    50%{
+        transform:translate(-50%,12px);
+    }
+
+}
+
+@keyframes floatLeft{
+
+    0%,100%{
+        transform:translateY(-50%);
+    }
+
+    50%{
+        transform:translate(-12px,-50%);
+    }
+
+}
+
+@keyframes floatRight{
+
+    0%,100%{
+        transform:translateY(-50%);
+    }
+
+    50%{
+        transform:translate(12px,-50%);
+    }
+
+}
+
+@keyframes glowPulse{
+
+    0%,100%{
+
+        transform:translate(-50%,-50%) scale(1);
+
+        opacity:.60;
+
+    }
+
+    50%{
+
+        transform:translate(-50%,-50%) scale(1.15);
+
+        opacity:.90;
+
+    }
+
+}
+
+/* =======================
+   HOVER EFFECTS
+======================= */
+
+.stat-box:hover{
+
+    transform:translateY(-8px);
+
+    transition:.3s;
+
+}
+
+.hero-buttons .btn{
+
+    transition:.3s;
+
+}
+
+.hero-buttons .btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.center-btn{
+
+    cursor:pointer;
+
+}
+
+.center-btn:hover{
+
+    box-shadow:0 10px 25px rgba(255,255,255,.35);
+
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media(max-width:992px){
+
+.hero-section{
+
+    padding:90px 0;
+
+    text-align:center;
+
+}
+
+.hero-left{
+
+    margin-bottom:80px;
+
+    padding-right:0;
+
+}
+
+.hero-left h1{
+
+    font-size:46px;
+
+}
+
+.hero-left p{
+
+    font-size:17px;
+
+}
+
+.hero-stats{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.hero-box{
+
+    width:360px;
+
+    height:360px;
+
+}
+
+.center-box{
+
+    width:220px;
+
+    height:220px;
+
+}
+
+.ai-logo{
+
+    width:60px;
+
+    height:60px;
+
+    font-size:22px;
+
+}
+
+.center-box h2{
+
+    font-size:24px;
+
+}
+
+.center-box p{
+
+    font-size:13px;
+
+}
+
+.floating-card{
+
+    width:130px;
+
+    padding:14px;
+
+}
+
+.floating-card h5{
+
+    font-size:14px;
+
+}
+
+.floating-card small{
+
+    font-size:11px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero-left h1{
+
+    font-size:36px;
+
+}
+
+.hero-box{
+
+    width:300px;
+
+    height:300px;
+
+}
+
+.center-box{
+
+    width:180px;
+
+    height:180px;
+
+}
+
+.floating-card{
+
+    width:110px;
+
+    padding:10px;
+
+}
+
+.floating-card h5{
+
+    font-size:12px;
+
+}
+
+.floating-card small{
+
+    font-size:10px;
+
+}
+
+}
+.hero-left h1,
+.hero-left p{
+    color: white;
+}
+.explore-btn{
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.explore-btn:hover{
+    background: white;
+    color: #1e1b4b;
+}

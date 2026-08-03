@@ -1,0 +1,191 @@
+/* ===========================
+   AI MATCH PAGE
+=========================== */
+
+.match-section{
+    min-height:100vh;
+    background:#0F172A;
+    padding:40px 0 70px;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.match-header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.match-header h2{
+    font-size:40px;
+    font-weight:700;
+}
+
+.match-header p{
+    color:#CBD5E1;
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* ===========================
+   SELECTED SKILL
+=========================== */
+
+.selected-skill{
+    background:#1E293B;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:25px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.selected-skill h4{
+    color:white;
+    margin-bottom:10px;
+}
+
+.selected-skill span{
+    background:#4F46E5;
+    color:white;
+    padding:10px 20px;
+    border-radius:25px;
+    font-weight:600;
+    display:inline-block;
+}
+
+/* ===========================
+   SEARCH BAR
+=========================== */
+
+.match-search{
+    margin-bottom:30px;
+}
+
+.match-search input{
+    width:100%;
+    padding:15px 20px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,.08);
+    background:#1E293B;
+    color:white;
+    outline:none;
+    font-size:16px;
+}
+
+.match-search input::placeholder{
+    color:#94A3B8;
+}
+
+.match-search input:focus{
+    border-color:#6366F1;
+}
+
+/* ===========================
+   MENTOR CARD
+=========================== */
+
+.mentor-card{
+    background:#1E293B;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    color:white;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.3s;
+    height:100%;
+}
+
+.mentor-card:hover{
+    transform:translateY(-8px);
+    border-color:#6366F1;
+    box-shadow:0 15px 35px rgba(99,102,241,.25);
+}
+
+.mentor-avatar{
+    width:80px;
+    height:80px;
+    margin:auto;
+    border-radius:50%;
+    background:#4F46E5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.mentor-card h4{
+    margin-bottom:10px;
+}
+
+.mentor-card p{
+    color:#CBD5E1;
+    margin-bottom:10px;
+}
+
+.mentor-card span{
+    color:#A5B4FC;
+    display:block;
+    margin-bottom:20px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.mentor-buttons{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+}
+
+.view-btn,
+.connect-btn{
+    border:none;
+    padding:10px 18px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.view-btn{
+    background:#334155;
+    color:white;
+}
+
+.view-btn:hover{
+    background:#475569;
+}
+
+.connect-btn{
+    background:#6366F1;
+    color:white;
+}
+
+.connect-btn:hover{
+    background:#4338CA;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.match-header h2{
+    font-size:32px;
+}
+
+.mentor-buttons{
+    flex-direction:column;
+}
+
+.view-btn,
+.connect-btn{
+    width:100%;
+}
+
+}

@@ -1,0 +1,155 @@
+/* ===================================
+   FOOTER
+=================================== */
+
+.footer{
+
+    background:#020617;
+
+    padding:70px 0 20px;
+
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.footer-logo h2{
+
+    color:#ffffff;
+
+    font-size:32px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.footer-logo p{
+
+    color:#94A3B8;
+
+    line-height:1.8;
+
+    font-size:16px;
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+.footer-links h4{
+
+    color:#ffffff;
+
+    margin-bottom:20px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+.footer-links ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.footer-links ul li{
+
+    color:#CBD5E1;
+
+    margin-bottom:14px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.footer-links ul li:hover{
+
+    color:#818CF8;
+
+    padding-left:6px;
+
+}
+
+/* ===========================
+   LINE
+=========================== */
+
+.footer hr{
+
+    border-color:rgba(255,255,255,.08);
+
+    margin:50px 0 20px;
+
+}
+
+/* ===========================
+   COPYRIGHT
+=========================== */
+
+.footer-bottom{
+
+    text-align:center;
+
+}
+
+.footer-bottom p{
+
+    color:#94A3B8;
+
+    margin:0;
+
+    font-size:15px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.footer-logo{
+
+    margin-bottom:35px;
+
+}
+
+.footer-links{
+
+    margin-bottom:30px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.footer{
+
+    padding:50px 0 20px;
+
+}
+
+.footer-logo h2{
+
+    font-size:28px;
+
+}
+
+.footer-links h4{
+
+    font-size:20px;
+
+}
+
+}

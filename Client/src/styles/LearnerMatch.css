@@ -1,0 +1,207 @@
+/* ==========================================
+   LEARNER MATCH PAGE
+========================================== */
+
+.match-section{
+    min-height:100vh;
+    background:#0F172A;
+    padding:40px 0 70px;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.match-header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.match-header h2{
+    font-size:42px;
+    font-weight:700;
+}
+
+.match-header p{
+    color:#CBD5E1;
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* ==========================================
+   SEARCH BOX
+========================================== */
+
+.search-box{
+    max-width:700px;
+    margin:0 auto 30px;
+}
+
+.search-box input{
+    width:100%;
+    padding:16px 20px;
+    background:#1E293B;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:15px;
+    color:white;
+    font-size:16px;
+    outline:none;
+}
+
+.search-box input::placeholder{
+    color:#94A3B8;
+}
+
+.search-box input:focus{
+    border-color:#6366F1;
+}
+
+/* ==========================================
+   LEARNER CARD
+========================================== */
+
+.learner-card{
+    background:#1E293B;
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+    color:white;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.3s;
+    height:100%;
+}
+
+.learner-card:hover{
+    transform:translateY(-8px);
+    border-color:#6366F1;
+    box-shadow:0 18px 35px rgba(99,102,241,.25);
+}
+
+/* ==========================================
+   AVATAR
+========================================== */
+
+.learner-avatar{
+    width:70px;
+    height:70px;
+    margin:0 auto 18px;
+    border-radius:50%;
+    background:#6366F1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:34px;
+}
+/* ==========================================
+   DETAILS
+========================================== */
+
+.learner-card h4{
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:12px;
+    color:white;
+}
+
+.interest{
+    color:#60A5FA;
+    font-size:15px;
+    margin-bottom:8px;
+}
+
+.level{
+    color:#FACC15;
+    font-size:15px;
+    margin-bottom:8px;
+}
+
+.rating{
+    color:#22C55E;
+    font-size:15px;
+    margin-bottom:10px;
+}
+
+.learner-card span{
+    display:block;
+    color:#CBD5E1;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.select-btn{
+    width:100%;
+    background:#6366F1;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:12px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.select-btn:hover{
+    background:#4338CA;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:768px){
+
+    .match-section{
+        padding:30px 15px 60px;
+    }
+
+    .match-header h2{
+        font-size:32px;
+    }
+
+    .match-header p{
+        font-size:16px;
+    }
+
+    .learner-card{
+        padding:20px;
+    }
+
+    .learner-avatar{
+        width:60px;
+        height:60px;
+        font-size:30px;
+    }
+
+    .learner-card h4{
+        font-size:20px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .match-header h2{
+        font-size:26px;
+    }
+
+    .match-header p{
+        font-size:14px;
+    }
+
+    .search-box input{
+        padding:14px 16px;
+        font-size:15px;
+    }
+
+    .select-btn{
+        padding:10px;
+        font-size:14px;
+    }
+
+}

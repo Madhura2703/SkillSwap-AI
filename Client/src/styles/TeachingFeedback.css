@@ -1,0 +1,252 @@
+/* ==========================================
+   TEACHING FEEDBACK PAGE
+========================================== */
+
+.feedback-section{
+    min-height:100vh;
+    background:#0F172A;
+    padding:40px 0 70px;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.feedback-header{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.feedback-header h2{
+    color:#FFFFFF;
+    font-size:42px;
+    font-weight:700;
+}
+
+.feedback-header p{
+    color:#CBD5E1;
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* ==========================================
+   MAIN CARD
+========================================== */
+
+.feedback-card{
+    max-width:950px;
+    margin:auto;
+    background:#1E293B;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 20px 40px rgba(0,0,0,.30);
+}
+
+/* ==========================================
+   SESSION SUMMARY
+========================================== */
+
+.summary-card{
+    background:#0F172A;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:16px;
+    padding:25px;
+    margin-bottom:35px;
+}
+
+.summary-card h3{
+    color:#FFFFFF;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.summary-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.summary-item{
+    background:#1E293B;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:14px;
+    padding:18px;
+    transition:.3s;
+}
+
+.summary-item:hover{
+    transform:translateY(-5px);
+    border-color:#6366F1;
+}
+
+.summary-item span{
+    display:block;
+    color:#94A3B8;
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.summary-item strong{
+    color:#FFFFFF;
+    font-size:17px;
+}
+
+/* ==========================================
+   FORM SECTION
+========================================== */
+
+.form-section{
+    margin-bottom:28px;
+}
+
+.form-section label{
+    display:block;
+    color:#FFFFFF;
+    font-size:16px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.form-control,
+.form-select{
+    background:#0F172A;
+    color:#FFFFFF;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:12px;
+    padding:14px 16px;
+    box-shadow:none;
+}
+
+.form-control:focus,
+.form-select:focus{
+    background:#0F172A;
+    color:#FFFFFF;
+    border-color:#6366F1;
+    box-shadow:none;
+}
+
+.form-control::placeholder{
+    color:#94A3B8;
+}
+
+textarea.form-control{
+    resize:none;
+}
+/* ==========================================
+   SUBMIT BUTTON
+========================================== */
+
+.submit-area{
+    text-align:center;
+    margin-top:40px;
+}
+
+.submit-feedback-btn{
+    background:#6366F1;
+    color:#FFFFFF;
+    border:none;
+    border-radius:12px;
+    padding:14px 35px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.submit-feedback-btn:hover{
+    background:#4338CA;
+    transform:translateY(-3px);
+    box-shadow:0 15px 30px rgba(99,102,241,.30);
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .feedback-card{
+        padding:30px;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .feedback-section{
+        padding:30px 15px 60px;
+    }
+
+    .feedback-header h2{
+        font-size:32px;
+    }
+
+    .feedback-header p{
+        font-size:16px;
+    }
+
+    .feedback-card{
+        padding:22px;
+    }
+
+    .summary-grid{
+        grid-template-columns:1fr;
+    }
+
+    .summary-card{
+        padding:20px;
+    }
+
+    .summary-card h3{
+        font-size:22px;
+    }
+
+    .summary-item{
+        padding:16px;
+    }
+
+    .form-section label{
+        font-size:15px;
+    }
+
+    .form-control,
+    .form-select{
+        padding:12px 14px;
+        font-size:15px;
+    }
+
+    .submit-feedback-btn{
+        width:100%;
+        padding:14px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .feedback-header h2{
+        font-size:26px;
+    }
+
+    .feedback-header p{
+        font-size:14px;
+    }
+
+    .feedback-card{
+        padding:18px;
+    }
+
+    .summary-card h3{
+        font-size:20px;
+    }
+
+    .summary-item strong{
+        font-size:15px;
+    }
+
+    .submit-feedback-btn{
+        font-size:15px;
+    }
+
+}

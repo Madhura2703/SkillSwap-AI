@@ -1,0 +1,288 @@
+/* ==========================================
+   MENTOR SKILL SESSION
+========================================== */
+
+.mentor-session{
+    min-height:100vh;
+    background:#0F172A;
+    padding:40px 0 70px;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.mentor-header{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.mentor-header h2{
+    color:#FFFFFF;
+    font-size:42px;
+    font-weight:700;
+}
+
+.mentor-header p{
+    color:#CBD5E1;
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* ==========================================
+   MAIN CARD
+========================================== */
+
+.mentor-card{
+    background:#1E293B;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:22px;
+    padding:35px;
+    box-shadow:0 20px 40px rgba(0,0,0,.30);
+}
+
+/* ==========================================
+   SESSION INFO CARDS
+========================================== */
+
+.info-card{
+    background:#0F172A;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:16px;
+    padding:22px;
+    text-align:center;
+    transition:.3s;
+    height:100%;
+}
+
+.info-card:hover{
+    transform:translateY(-6px);
+    border-color:#6366F1;
+    box-shadow:0 15px 30px rgba(99,102,241,.25);
+}
+
+.info-card h5{
+    color:#FACC15;
+    font-size:18px;
+    margin-bottom:12px;
+    font-weight:700;
+}
+
+.info-card span{
+    color:#E2E8F0;
+    font-size:16px;
+    font-weight:500;
+}
+
+/* ==========================================
+   RESOURCE BOX
+========================================== */
+
+.resource-box{
+    margin-top:35px;
+    background:#0F172A;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:16px;
+    padding:25px;
+}
+
+.resource-box h3{
+    color:white;
+    font-size:22px;
+    margin-bottom:18px;
+}
+
+/* ==========================================
+   INPUTS
+========================================== */
+
+.resource-box .form-control{
+    background:#1E293B;
+    color:white;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:12px;
+    padding:14px 16px;
+    box-shadow:none;
+}
+
+.resource-box .form-control:focus{
+    background:#1E293B;
+    color:white;
+    border-color:#6366F1;
+    box-shadow:none;
+}
+
+.resource-box .form-control::placeholder{
+    color:#94A3B8;
+}
+
+.resource-box textarea{
+    resize:none;
+}
+/* ==========================================
+   UPLOAD BUTTON
+========================================== */
+
+.upload-btn{
+    display:inline-block;
+    background:#6366F1;
+    color:#FFFFFF;
+    padding:12px 28px;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    text-decoration:none;
+}
+
+.upload-btn:hover{
+    background:#4338CA;
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(99,102,241,.30);
+}
+
+/* Hide default file input */
+
+input[type="file"]{
+    display:none;
+}
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.action-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.start-btn,
+.assistant-btn,
+.end-btn{
+    border:none;
+    border-radius:12px;
+    padding:14px 28px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+/* Start Session */
+
+.start-btn{
+    background:#22C55E;
+    color:white;
+}
+
+.start-btn:hover{
+    background:#16A34A;
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(34,197,94,.30);
+}
+
+/* AI Teaching Assistant */
+
+.assistant-btn{
+    background:#6366F1;
+    color:white;
+}
+
+.assistant-btn:hover{
+    background:#4338CA;
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(99,102,241,.30);
+}
+
+/* End Session */
+
+.end-btn{
+    background:#EF4444;
+    color:white;
+}
+
+.end-btn:hover{
+    background:#DC2626;
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(239,68,68,.30);
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:768px){
+
+    .mentor-session{
+        padding:30px 15px 60px;
+    }
+
+    .mentor-header h2{
+        font-size:32px;
+    }
+
+    .mentor-header p{
+        font-size:16px;
+    }
+
+    .mentor-card{
+        padding:22px;
+    }
+
+    .resource-box{
+        padding:20px;
+    }
+
+    .resource-box h3{
+        font-size:20px;
+    }
+
+    .action-buttons{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .start-btn,
+    .assistant-btn,
+    .end-btn{
+        width:100%;
+    }
+
+    .upload-btn{
+        width:100%;
+        text-align:center;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .mentor-header h2{
+        font-size:26px;
+    }
+
+    .mentor-header p{
+        font-size:14px;
+    }
+
+    .mentor-card{
+        padding:18px;
+    }
+
+    .info-card{
+        padding:18px;
+    }
+
+    .info-card h5{
+        font-size:16px;
+    }
+
+    .info-card span{
+        font-size:14px;
+    }
+
+}

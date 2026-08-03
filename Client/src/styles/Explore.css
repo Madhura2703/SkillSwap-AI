@@ -1,0 +1,159 @@
+/* ===========================
+   EXPLORE PAGE
+=========================== */
+
+.explore-section{
+    min-height:100vh;
+    background:#0F172A;
+    padding:40px 0 70px;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.explore-header{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+.explore-header h2{
+    font-size:42px;
+    font-weight:700;
+}
+
+.explore-header p{
+    color:#CBD5E1;
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.search-box{
+    margin-bottom:30px;
+}
+
+.search-box input{
+    width:100%;
+    padding:16px 20px;
+    background:#1E293B;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:15px;
+    color:white;
+    font-size:16px;
+    outline:none;
+}
+
+.search-box input::placeholder{
+    color:#94A3B8;
+}
+
+.search-box input:focus{
+    border-color:#6366F1;
+}
+
+/* ===========================
+   CATEGORIES
+=========================== */
+
+.categories{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.categories button{
+    background:#1E293B;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.categories button:hover{
+    background:#4F46E5;
+}
+
+/* ===========================
+   SKILL CARDS
+=========================== */
+
+.skill-card{
+    background:#1E293B;
+    border-radius:18px;
+    padding:30px;
+    color:white;
+    text-align:center;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.3s;
+    height:100%;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+    border-color:#6366F1;
+    box-shadow:0 18px 35px rgba(99,102,241,.25);
+}
+
+.skill-card h4{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.skill-card p{
+    color:#FACC15;
+    margin-bottom:10px;
+}
+
+.skill-card span{
+    display:block;
+    color:#CBD5E1;
+    margin-bottom:20px;
+}
+
+.skill-card button{
+    background:#6366F1;
+    color:white;
+    border:none;
+    padding:10px 25px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.skill-card button:hover{
+    background:#4338CA;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.explore-header h2{
+    font-size:32px;
+}
+
+.categories{
+    justify-content:center;
+}
+
+.categories button{
+    padding:10px 18px;
+    font-size:14px;
+}
+
+.skill-card{
+    padding:22px;
+}
+
+}
